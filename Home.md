@@ -24,6 +24,53 @@ Le plugin est compatible avec les serveurs Minecraft (26.1+) utilisant Paper. Po
 La gestion des équipes se fait entièrement en jeu avec l'item de gestion d'équipe.
 Les joueurs peuvent créer des équipes, rejoindre des équipes existantes, et gérer les membres de leur équipe.
 
+## Commandes
+
+### Commandes directes
+- `/shop` : Ouvre la boutique en jeu.
+- `/kit choose <nom kit>` : Permet de choisir un kit de départ.
+
+### Commandes joueur
+- `/tfl team` : Ouvre le menu de gestion d'équipe.
+
+### Commandes opérateur
+
+#### Gestion de partie
+- `/tfl start` : Lance une partie.
+- `/tfl stop` : Arrête complètement la partie en cours, tous les joueurs sont téléportés au lobby.
+- `/tfl earlyRise` : Déclenche la montée de la lave avant la fin du temps de préparation.
+- `/tfl pause` : Met la partie en pause, la montée de la lave est stoppée. (DEPRECATED)
+- `/tfl resume` : Reprend la partie après une pause. (DEPRECATED)
+- `/tfl setLevel <couche>` : Permet de définir le niveau de la lave. (DEPRECATED)
+- `/tfl getLevel` : Permet de connaître le niveau actuel de la lave. (DEPRECATED)
+- `/tfl setSpeed <nbTicks>` : Permet de définir la vitesse de montée de la lave. (DEPRECATED)
+- `/tfl getSpeed` : Permet de connaître la vitesse actuelle de montée de la lave. (DEPRECATED)
+
+#### Gestion de map
+- `/tfl map reset map <nom de la map>` : Charge une map personnalisée.
+- `/tfl map reset random [seed]` : Génère une map aléatoire.
+- `/tfl map preview` : Permet de prévisualiser la map générée en spectateur.
+- `/tfl map setCenter [<x> <z>]` : Permet de définir le centre de la map générée.
+
+#### Commandes de configuration
+- `/tfl config <section> set <clé> <valeur>` : Permet de modifier un paramètre de configuration.
+- `/tfl config <section> get <clé>` : Permet de connaître la valeur actuelle d'un paramètre de configuration.
+- `/tfl config <section> gui` : Ouvre l'interface graphique de configuration.
+- `/tfl config <section> save` : Sauvegarde les paramètres de configuration dans le fichier correspondant.
+- `/tfl config <section> list` : Permet de lister tous les paramètres de configuration disponibles pour une section.
+
+#### Commandes de debug
+- `/tfl debug dangerState` : Permet de connaître l'état actuel de la montée de la lave.
+- `/tfl debug gamble computeRtp` : Permet de calculer le RTP actuel du système de pari.
+- `/tfl debug gameState` : Permet de connaître l'état actuel de la partie.
+- `/tfl debug kit` : Permet de lister tous les kits disponibles.
+- `/tfl debug kit <nom kit>` : Permet de connaître les détails d'un kit spécifique.
+- `/tfl debug oreCount <rayon>` : Permet de compter le nombre de minerais dans un rayon autour du joueur. Utile pour régler les paramètres liés à l'économie.
+- `/tfl debug playerKits` : Permet de connaître les kits équipés par les joueurs.
+- `/tfl debug playerStats` : Permet d'afficher toutes les statistiques des joueurs (c'est plus pour voir si la base de donnée fonctionne correctement que vraiment récupérer des stats).
+- `/tfl debug respawnTeam` : Permet de lister les ancres de réapparition d'équipe et leurs positions.
+- `/tfl debug team` : Permet de lister toutes les équipes et leurs membres.
+
 ## Configuration
 
 ### Paramètres de jeu
